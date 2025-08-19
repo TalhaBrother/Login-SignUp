@@ -1,0 +1,130 @@
+*{
+     font-family: "Poppins", sans-serif;
+}
+.container{
+    display: flex;
+    justify-content: center;
+    height: 100vh;
+    width: 100vw;
+}
+.loginForm{
+    background-color: rgb(171, 171, 171);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 100%;
+    padding-bottom: 5rem;
+
+}
+
+.welcome{
+     font-family: "Poppins", sans-serif;
+     width: 30%;
+     height: 70%;
+     color: white;
+     background-color: rgb(38, 123, 38);
+     display: flex;
+     flex-direction: column;
+     justify-content: center;
+     margin-top: 5rem;
+     padding: 2rem;
+     border-radius: 5px;
+}
+.statement{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.statement p{
+   text-align: center;
+}
+.form{
+     font-family: "Poppins", sans-serif;
+     width: 30%;
+     height: 70%;
+     background-color: aqua;
+     display: flex;
+     flex-direction: column;
+     justify-content: center;
+     margin-top: 5rem;
+     padding: 2rem;
+     border-radius: 5px;
+      background-color: rgb(255, 255, 255);
+}
+.head{
+    display: flex;
+    justify-content: center;
+}
+#loginEmail,#loginPass,#loginBtn,#signEmail,#signPass,#signBtn{
+    padding: 15px 25px 15px 25px;
+    font-family: "Poppins", sans-serif;
+    font-weight:400;
+    font-size: large;
+    border-radius: 3px;
+    
+}
+#loginBtn,#signBtn{
+    background-color: rgb(38, 123, 38) ;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+.input{
+    display: flex;
+    gap: 10px;
+    flex-direction: column;
+    width: 100%;
+}
+#register{
+    display: flex;
+    justify-content:right;
+    align-items: baseline;
+     width: 90%;
+}
+#GoogleBtn,#FbBtn{
+    font-family: "Poppins", sans-serif;
+     
+     border: none;
+     background-color: transparent;
+     cursor: pointer;
+     
+
+}
+
+.fa-brands{
+    font-size: xx-large;
+}
+.fa-google-plus{
+    color: rgb(230, 152, 8);
+}
+.fa-facebook{
+    color: rgb(16, 16, 196);
+}
+.signOpt{
+    display: flex;
+    justify-content: center;
+}
+
+@media (max-width:1200px) and (min-width:1000px) {
+    .welcome{
+        width: 35%;
+    }
+    .form{
+        width: 35%;
+    }
+}
+@media (max-width:1000px) {
+    .loginForm{
+        flex-direction: column;
+        height: 100vh;
+    }
+    .welcome{
+        width: 70%;
+    }
+    .form{
+        width: 70%;
+        margin-top:0rem ;
+    }
+}
